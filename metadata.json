@@ -1,0 +1,6 @@
+{
+  "name": "Mizuha — Pure Canned Drinking Water",
+  "description": "Six-stage purified drinking water in infinitely recyclable 300ml matte aluminium cans, crafted in Tiruchirapalli, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

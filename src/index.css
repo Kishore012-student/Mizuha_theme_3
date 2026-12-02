@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --mizuha-hero: #b7d5ea;
+  --mizuha-canvas: #edf5fb;
+  --mizuha-cobalt: #0a4d9c;
+  --mizuha-cobalt-deep: #07366f;
+  --mizuha-azure: #3e89d1;
+  --mizuha-card: #a8cbe4;
+  --mizuha-brass: #d98a2b;
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-hand: 'Caveat', cursive;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--mizuha-canvas);
+    color: var(--mizuha-cobalt);
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Smooth curved marquee keyframes */
+@keyframes mizuha-marquee-shift {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Floating subtle ambient drift for botanical/ice accents */
+@keyframes mizuha-float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.animate-mizuha-float {
+  animation: mizuha-float 5.5s ease-in-out infinite;
+}
+
+.animate-mizuha-float-delayed {
+  animation: mizuha-float 6.2s ease-in-out 1.4s infinite;
+}
+
+/* Gentle idle bob for the product image stage can */
+@keyframes mizuha-can-bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-mizuha-can-bob {
+  animation: mizuha-can-bob 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mizuha-float,
+  .animate-mizuha-float-delayed,
+  .animate-mizuha-can-bob {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
